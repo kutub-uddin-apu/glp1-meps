@@ -45,3 +45,11 @@ Tables are written to `results/tables/` and figures to `results/figures/`.
 - Estimates flagged `flag_unreliable` have fewer than 100 people or a relative standard error above 30%.
 - The persistence sample is small (275 users), so its subgroup estimates are uncertain.
 - Prescribed Medicines files cover outpatient fills reported by households and pharmacies. Some compounded products may be missed or misnamed.
+
+## Figures
+
+![GLP-1 use by insurance](results/figures/figure1_use_by_insurance.png)
+
+![GLP-1 use by family income](results/figures/figure2_use_by_income.png)
+
+![GLP-1 use by BMI, 2024](results/figures/figure3_use_by_bmi_2024.png)

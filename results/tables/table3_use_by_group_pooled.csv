@@ -1,0 +1,29 @@
+variable,group,n_unweighted,n_users_unweighted,estimate,ci_low,ci_high,flag_unreliable
+insurance,Medicare + other public (65+),1648,119,6.47,4.79,8.14,False
+insurance,Medicare + private (65+),3677,234,6.42,5.38,7.46,False
+insurance,Medicare only (65+),3879,186,5.49,4.47,6.52,False
+insurance,Private (<65),13975,577,3.9,3.47,4.34,False
+insurance,Public only (<65),4303,238,4.51,3.7,5.32,False
+insurance,Uninsured (<65),2114,10,0.57,0.09,1.06,True
+income,High (400%+),12652,576,4.42,3.97,4.87,False
+income,Low (125-199%),3547,150,3.52,2.86,4.18,False
+income,Middle (200-399%),8142,372,4.21,3.7,4.72,False
+income,Near poor (100-124%),1242,65,4.57,3.08,6.06,False
+income,Poor (<100% FPL),4160,211,4.15,3.42,4.88,False
+race_eth,Hispanic,5915,218,3.28,2.66,3.89,False
+race_eth,Non-Hispanic Asian,1760,34,1.84,1.07,2.62,False
+race_eth,Non-Hispanic Black,3794,209,4.48,3.56,5.4,False
+race_eth,Non-Hispanic White,17383,877,4.78,4.35,5.21,False
+race_eth,Non-Hispanic other/multiple,891,36,3.89,2.12,5.65,False
+age_group,18-39,8746,103,1.29,0.97,1.6,False
+age_group,40-49,4309,164,3.6,2.97,4.24,False
+age_group,50-64,7337,558,7.6,6.71,8.49,False
+age_group,65+,9351,549,6.04,5.3,6.79,False
+sex_l,Female,15816,824,4.83,4.4,5.26,False
+sex_l,Male,13927,550,3.62,3.22,4.03,False
+region_l,Midwest,6173,291,4.06,3.47,4.65,False
+region_l,Northeast,4619,238,4.75,3.97,5.54,False
+region_l,South,11544,569,4.71,4.22,5.2,False
+region_l,West,7407,276,3.26,2.65,3.88,False
+diabetes,Diabetes,4283,1086,26.94,25.15,28.72,False
+diabetes,No diabetes,25443,287,1.18,1.01,1.35,False

@@ -1,0 +1,35 @@
+model,term,odds_ratio,ci_low,ci_high,p_value,n
+age_18_64,insurance_Public only (<65),0.87,0.65,1.15,0.3302,20379
+age_18_64,insurance_Uninsured (<65),0.15,0.06,0.38,0.0001,20379
+age_18_64,income_Low (125-199%),0.48,0.34,0.68,0.0,20379
+age_18_64,income_Middle (200-399%),0.77,0.6,0.99,0.0381,20379
+age_18_64,income_Near poor (100-124%),0.64,0.36,1.14,0.1283,20379
+age_18_64,income_Poor (<100% FPL),0.65,0.47,0.91,0.012,20379
+age_18_64,race_eth_Hispanic,0.72,0.54,0.97,0.0281,20379
+age_18_64,race_eth_Non-Hispanic Asian,0.34,0.19,0.62,0.0004,20379
+age_18_64,race_eth_Non-Hispanic Black,0.66,0.46,0.94,0.0204,20379
+age_18_64,race_eth_Non-Hispanic other/multiple,0.73,0.41,1.3,0.2899,20379
+age_18_64,age_group_18-39,0.45,0.32,0.62,0.0,20379
+age_18_64,age_group_40-49,0.79,0.62,1.0,0.0479,20379
+age_18_64,sex_l_Female,2.09,1.71,2.56,0.0,20379
+age_18_64,region_l_Midwest,0.92,0.71,1.21,0.5607,20379
+age_18_64,region_l_Northeast,1.22,0.9,1.65,0.1977,20379
+age_18_64,region_l_West,0.78,0.6,1.02,0.07,20379
+age_18_64,diabetes_Diabetes,35.62,28.33,44.8,0.0,20379
+age_18_64,year_2024,1.62,1.37,1.92,0.0,20379
+age_65_plus,insurance_Medicare + other public (65+),1.03,0.72,1.49,0.8606,9200
+age_65_plus,insurance_Medicare + private (65+),1.44,1.08,1.92,0.0142,9200
+age_65_plus,income_Low (125-199%),0.64,0.43,0.95,0.0273,9200
+age_65_plus,income_Middle (200-399%),0.97,0.71,1.33,0.8393,9200
+age_65_plus,income_Near poor (100-124%),1.05,0.62,1.77,0.8659,9200
+age_65_plus,income_Poor (<100% FPL),0.57,0.36,0.9,0.0159,9200
+age_65_plus,race_eth_Hispanic,0.69,0.42,1.15,0.1546,9200
+age_65_plus,race_eth_Non-Hispanic Asian,0.18,0.07,0.45,0.0002,9200
+age_65_plus,race_eth_Non-Hispanic Black,0.58,0.38,0.88,0.0102,9200
+age_65_plus,race_eth_Non-Hispanic other/multiple,0.61,0.27,1.36,0.2267,9200
+age_65_plus,sex_l_Female,1.05,0.81,1.36,0.6999,9200
+age_65_plus,region_l_Midwest,0.83,0.59,1.18,0.3018,9200
+age_65_plus,region_l_Northeast,1.31,0.87,1.98,0.1927,9200
+age_65_plus,region_l_West,0.8,0.54,1.18,0.2532,9200
+age_65_plus,diabetes_Diabetes,42.97,28.54,64.68,0.0,9200
+age_65_plus,year_2024,1.54,1.3,1.83,0.0,9200

@@ -1,0 +1,14 @@
+model,reference_group
+age_18_64,Private insurance
+age_18_64,50-64
+age_18_64,High income (400%+ FPL)
+age_18_64,Non-Hispanic White
+age_18_64,Male
+age_18_64,South
+age_18_64,No diabetes
+age_65_plus,Medicare only
+age_65_plus,High income (400%+ FPL)
+age_65_plus,Non-Hispanic White
+age_65_plus,Male
+age_65_plus,South
+age_65_plus,No diabetes

@@ -1,0 +1,11 @@
+variable,group,n_unweighted,n_yes_unweighted,estimate_pct,ci_low,ci_high,flag_unreliable,diabetes_status
+bmi_cat,Under 25,258,39,14.5,9.2,19.7,False,Diabetes
+bmi_cat,25-29.9 (overweight),472,110,26.7,21.8,31.7,False,Diabetes
+bmi_cat,30-34.9 (obesity I),451,151,35.4,30.3,40.4,False,Diabetes
+bmi_cat,35-39.9 (obesity II),263,106,41.5,34.1,48.9,False,Diabetes
+bmi_cat,40+ (obesity III),194,90,51.0,43.3,58.7,False,Diabetes
+bmi_cat,Under 25,3129,12,0.4,0.1,0.7,True,No diabetes
+bmi_cat,25-29.9 (overweight),3138,31,1.1,0.6,1.5,False,No diabetes
+bmi_cat,30-34.9 (obesity I),1676,37,2.2,1.4,2.9,False,No diabetes
+bmi_cat,35-39.9 (obesity II),713,29,4.1,2.4,5.7,False,No diabetes
+bmi_cat,40+ (obesity III),533,38,7.2,4.4,10.0,False,No diabetes

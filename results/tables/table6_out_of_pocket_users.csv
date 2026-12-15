@@ -1,0 +1,17 @@
+variable,group,n_users_unweighted,mean_annual_oop_usd,oop_ci_low,oop_ci_high,mean_annual_total_paid_usd,oop_pct_of_total
+all,All users,1374,312,274,351,7067,4.4
+insurance,Medicare + other public (65+),119,64,0,137,7219,0.9
+insurance,Medicare + private (65+),234,411,292,530,7691,5.3
+insurance,Medicare only (65+),186,734,584,884,7152,10.3
+insurance,Private (<65),577,256,208,305,7169,3.6
+insurance,Public only (<65),238,110,48,173,6057,1.8
+income,High (400%+),576,381,315,446,7190,5.3
+income,Low (125-199%),150,256,142,369,6198,4.1
+income,Middle (200-399%),372,288,231,345,7234,4.0
+income,Near poor (100-124%),65,144,60,228,7151,2.0
+income,Poor (<100% FPL),211,147,78,215,6754,2.2
+race_eth,Hispanic,218,234,148,320,5794,4.0
+race_eth,Non-Hispanic Black,209,271,170,371,5974,4.5
+race_eth,Non-Hispanic White,877,343,289,397,7513,4.6
+diabetes,Diabetes,1086,336,289,383,7590,4.4
+diabetes,No diabetes,287,239,175,304,5469,4.4

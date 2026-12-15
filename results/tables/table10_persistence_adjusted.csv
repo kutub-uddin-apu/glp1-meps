@@ -1,0 +1,6 @@
+term,odds_ratio,ci_low,ci_high,p_value,n
+Below 200% FPL,0.93,0.32,2.64,0.8861,275
+"Hispanic, Black, Asian or other",0.37,0.16,0.88,0.0237,275
+Medicare (65+),0.95,0.38,2.38,0.9077,275
+Public only or uninsured (<65),1.74,0.35,8.77,0.5013,275
+No diabetes,0.15,0.06,0.36,0.0,275
